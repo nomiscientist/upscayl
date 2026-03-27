@@ -37,9 +37,9 @@
   "main": "export/electron/index.js",
   "scripts": {
     "clean": "rimraf dist renderer/.next renderer/out",
-    "start": "tsc && electron .",
-    "dev": "tsc && electron .",
-    "build": "tsc && npm run validate-schema && next build renderer",
+    "start": "node init && tsc && electron .",
+    "dev": "node init && tsc && electron .",
+    "build": "node init && tsc && npm run validate-schema && next build renderer",
     "tsc": "tsc",
     "pack-app": "tsc && npm run build && electron-builder --dir",
     "dist": "tsc && npm run build && cross-env DEBUG=* electron-builder",
